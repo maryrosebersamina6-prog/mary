@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Lover's Hub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url('books.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        header {
+            background-color: rgba(51, 51, 51, 0.9);
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: rgba(68, 68, 68, 0.9);
+            color: #fff;
+            padding: 0.5em 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0.5em 1em;
+            display: inline-block;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-button {
+            background-color: #f9f9f9;
+            color: #333;
+            padding: 10px 16px;
+            font-size: 13px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-width: 180px;
+        }
+
+        .dropdown-button .arrow {
+            margin-left: 8px;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            min-width: 140px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 4px;
+            right: 0;
+        }
+
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            border-bottom: 1px solid #eee;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        /* ----------- Enhanced Book Styles with Hover ----------- */
+        .book {
+            background-color: rgba(255, 255, 255, 0.95);
+            color: #333;
+            width: 220px;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .book:hover {
+            transform: translateY(-10px) scale(1.07);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+            cursor: pointer;
+        }
+
+        .book img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .book h3 {
+            font-size: 18px;
+            margin: 10px 0 5px;
+        }
+
+        .book p {
+            margin: 3px 0;
+            font-size: 14px;
+        }
+
+        .book a {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 6px 12px;
+            text-decoration: none;
+            background-color: #333;
+            color: #fff;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.3s;
+            font-size: 14px;
+        }
+
+        .book a:hover {
+            background-color: #ff6600;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: rgba(51, 51, 51, 0.9);
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Book Lover's Hub</h1>
+        <p><i>Your ultimate destination for books recommendations and reviews</i></p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="galery1.html">Books</a>
+        <a href="page2.html">New Releases</a>
+        <a href="Authors.html">Authors</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">Feedback</a>
+        <div class="dropdown">
+            <button class="dropdown-button">Browse <span class="arrow">&#9660;</span></button>
+            <div class="dropdown-content">
+                <a href="bookcover1.html">Fiction</a>
+                <a href="bookcover2.html">Non-fiction</a>
+                
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>New Releases</h2>
+        <div class="book">
+            <img src="r5.jpeg" alt="New Book 1">
+            <h3>The Midnight Library</h3>
+            <p>Matt Haig</p>
+            <p>Published: August 2020</p>
+            <a href="https://share.google/lQ69ltpbehP3EEoJE">Read More</a>
+        </div>
+        <div class="book">
+            <img src="r6.jpeg" alt="New Book 2">
+            <h3>Project Hail Mary</h3>
+            <p>Andy Weir</p>
+            <p>Published: May 2021</p>
+            <a href="https://www.google.com/search?q=Project+Hail+Mary+(film)">Read More</a>
+        </div>
+        <!-- Add more new releases here -->
+    </div>
+
+    <footer>
+        &copy; 2025 Book Lover's Hub
+    </footer>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body {
+        background-image: url('books.jpg');
+        height: 5vh;
+        background-size: cover;
+        background-position: center;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: rgb(2, 2, 2);
+     }
+
+    header {
+        background-color: #333;
+        color: #fff;
+        padding: 1.2em 0;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    nav {
+        background-color: #444;
+        color: #fff;
+        padding: 0.6em 0;
+        text-align: center;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        padding: 0.5em 1em;
+        display: inline-block;
+        font-weight: bold;
+        transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+        background-color: #ffcc00;
+        color: #222;
+        border-radius: 5px;
+        transform: scale(1.1);
+    }
+
+    .container {
+        width: 80%;
+        margin: 20px auto;
+        overflow: hidden;
+    }
+
+    .book {
+        width: 20%;
+        float: left;
+        margin: 10px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        background-color: #fff;
+        text-align: center;
+    }
+
+    .book img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    footer {
+        background-color: #333;
+        color: #fff;
+        text-align: center;
+        padding: 1em 0;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    }
+
+    /* ----------- PROLOGUE SECTION ----------- */
+    #prologue {
+        padding: 50px 20px;
+        background-color: rgba(249, 249, 249, 0.9);
+        border-top: 2px solid #ddd;
+        border-bottom: 2px solid #ddd;
+        backdrop-filter: blur(5px);
+        animation: fadeIn 1.5s ease-in;
+    }
+
+    #prologue h2 {
+        font-size: 2em;
+        color: #222;
+        margin-bottom: 0.3em;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    #prologue p span {
+        font-size: 1.5em;
+        color: #ff9800;
+        margin: 0 6px;
+    }
+
+    .prologue-content {
+        max-width: 850px;
+        margin: 30px auto;
+        padding: 30px;
+        background-color: #fff;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .prologue-content:hover {
+        transform: scale(1.02);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .prologue-text {
+        font-family: 'Georgia', serif;
+        font-size: 1.15em;
+        line-height: 1.9em;
+        color: #050505;
+        text-align: justify;
+        text-indent: 40px;
+        letter-spacing: 0.02em;
+    }
+
+    .prologue-text:first-of-type {
+        font-variant: small-caps;
+        letter-spacing: 0.05em;
+        font-size: 1.3em;
+    }
+
+    .prologue-text::first-letter {
+        font-size: 2em;
+        font-weight: bold;
+        color: #ff9800;
+        float: left;
+        margin-right: 8px;
+        line-height: 1;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+      .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-button {
+      background-color: #f9f9f9;
+      color: #333;
+      padding: 10px 16px;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-width: 180px;
+      transition: all 0.3s ease;
+    }
+
+    .dropdown-button:hover {
+      background-color: #ffcc00;
+      color: #111;
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #fff;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 4px;
+      right: 0;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      transition: all 0.3s ease;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ffcc00;
+      color: #111;
+      padding-left: 25px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Book Lover's Hub</h1>
+        <p>Your ultimate destination for book recommendations and reviews</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="galery1.html">Books</a>
+        <a href="page2.html">New Releases</a>
+        <a href="Authors.html">Authors</a>
+        <a href="contact.html">Contact</a>
+
+         <div class="dropdown">
+      <button class="dropdown-button">Browse <span class="arrow">&#9660;</span></button>
+      <div class="dropdown-content">
+        <a href="bookcover1.html">Fiction</a>
+        <a href="bookcover2.html">Non-fiction</a>
+        <a href="#">Drama</a>
+        <a href="#">Fantasy</a>
+        <a href="#">Mystery</a>
+        <a href="#">Horror</a>
+        <a href="#">Romance</a>
+        <a href="#">Comedy</a>
+      </div>
+    </nav>
+
+    <section id="prologue">
+        <center><h2>Prologue</h2></center>
+        <center>
+            <p>
+                <span>&#128065;</span> -
+                <span>&#9734;</span> -
+                <span>&#128172;</span>
+            </p>
+        </center>
+
+        <div class="prologue-content">
+            <p class="prologue-text">
+               This is the world of Asari Ora In the days of old when all was new and nothing was tainted, this was truly a world of prosperity.
+                   The original one who had created Asari Ora watched over the planet from the realm of immortals in which he ruled.                   
+                    After seeing the world so peaceful and rich with life, he decided to bless the land with a sublime energy even greater than the ones that had been used to create it. This very power, he hoped, would be able to forever support any and all creatures who inhabited his creation.                   
+                    The energy provided brought Asari Ora into an era of discovery and advancement.Some people even found ways to harness the energy.
+            </p>
+
+            <p class="prologue-text">
+                However One fateful evening, a group of enlightened beings known as elves  thought to be direct descendants of the gods received a prophecy from the heavens.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Book Lover's Hub | All rights reserved.</p>
+    </footer>
+</body>
+</html>

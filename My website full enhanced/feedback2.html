@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You!</title>
+
+    <style>
+        body {
+            background-image: url(books.jpg);
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #030303;
+        }
+
+        header {
+            background-color: #b8b0b0;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #3f3e3e;
+            padding: 0.5em 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0.5em 1em;
+            display: inline-block;
+        }
+
+        /* --- Thank You Card Design --- */
+        .thankyou-box {
+            width: 55%;
+            margin: 120px auto;
+            padding: 40px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 1s ease-out;
+        }
+
+        .thankyou-box h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .thankyou-box p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .back-btn {
+            padding: 12px 25px;
+            background: #00a8ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #0077cc;
+            transform: scale(1.06);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-button {
+      background-color: #f9f9f9;
+      color: #333;
+      padding: 10px 16px;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-width: 180px;
+      transition: all 0.3s ease;
+    }
+
+    .dropdown-button:hover {
+      background-color: #ffcc00;
+      color: #111;
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #fff;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 4px;
+      right: 0;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      transition: all 0.3s ease;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ffcc00;
+      color: #111;
+      padding-left: 25px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Book Lover's Hub</h1>
+        <p>Your ultimate destination for book recommendations and reviews</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="galery1.html">Books</a>
+        <a href="page2.html">New Releases</a>
+        <a href="Authors.html">Authors</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">Feedback</a>
+
+        <div class="dropdown">
+          <button class="dropdown-button">Browse <span class="arrow">&#9660;</span></button>
+          <div class="dropdown-content">
+            <a href="bookcover1.html">Fiction</a>
+            <a href="bookcover2.html">Non-fiction</a>
+          </div>
+    </nav>
+
+    <!-- THANK YOU CARD -->
+    <div class="thankyou-box">
+        <h1>Thank You!</h1>
+        <p>Your feedback has been received.<br>We appreciate your time and support! 📚</p>
+
+        <a href="feedback.html" class="back-btn">Go Back</a>
+    </div>
+
+</body>
+</html>

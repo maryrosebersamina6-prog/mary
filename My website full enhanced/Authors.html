@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Lover's Hub - Authors</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: url('books.jpg') no-repeat center center/cover;
+      color: #fff;
+    }
+
+    header {
+      background-color: rgba(0,0,0,0.8);
+      text-align: center;
+      padding: 2em 1em;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ffcc00;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 0.5em;
+      font-size: 1.2em;
+      color: #ddd;
+    }
+
+    nav {
+      text-align: center;
+      background-color: rgba(0,0,0,0.7);
+      padding: 1em 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #ffcc00;
+      left: 50%;
+      bottom: -5px;
+      transition: 0.3s;
+      transform: translateX(-50%);
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .authors-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      width: 90%;
+      margin: 50px auto;
+    }
+
+    .author-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .author-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ffcc00;
+      margin-bottom: 15px;
+      transition: transform 0.4s ease;
+    }
+
+    .author-card h3 {
+      margin: 10px 0 5px;
+      color: #ffcc00;
+      font-size: 1.2em;
+    }
+
+    .author-card p {
+      font-size: 0.95em;
+      color: #ddd;
+      margin-bottom: 10px;
+    }
+
+    .author-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 15px 25px rgba(255,204,0,0.5);
+    }
+
+    .author-card:hover img {
+      transform: scale(1.1) rotate(2deg);
+    }
+
+    footer {
+      background-color: rgba(0,0,0,0.8);
+      color: #fff;
+      text-align: center;
+      padding: 1em 0;
+      margin-top: 50px;
+    }
+
+    @media(max-width: 600px){
+      .authors-container {
+        grid-template-columns: 1fr;
+      }
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-button {
+      background-color: #f9f9f9;
+      color: #333;
+      padding: 10px 16px;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-width: 180px;
+      transition: all 0.3s ease;
+    }
+
+    .dropdown-button:hover {
+      background-color: #ffcc00;
+      color: #111;
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #fff;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 4px;
+      right: 0;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      transition: all 0.3s ease;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ffcc00;
+      color: #111;
+      padding-left: 25px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Book Lover's Hub</h1>
+  <p>Meet Our Favorite Authors</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="galery1.html">Books</a>
+  <a href="page2.html">New Releases</a>
+  <a href="Authors.html">Authors</a>
+  <a href="contact.html">Contact</a>
+  <a href="feedback.html">Feedback</a>
+
+ <div class="dropdown">
+      <button class="dropdown-button">Browse <span class="arrow">&#9660;</span></button>
+      <div class="dropdown-content">
+        <a href="bookcover1.html">Fiction</a>
+        <a href="bookcover2.html">Non-fiction</a>
+      </nav>
+      </div>
+
+<section class="authors-container">
+  <div class="author-card">
+    <img src="p1.jpg" alt="Jane Austen">
+    <h3>Jane Austen</h3>
+    <p>Author of Pride and Prejudice</p>
+  </div>
+
+  <div class="author-card">
+    <img src="p2.jpg" alt="George Orwell">
+    <h3>George Orwell</h3>
+    <p>Author of 1984 and Animal Farm</p>
+  </div>
+
+  <div class="author-card">
+    <img src="p3.jpg" alt="Mark Twain">
+    <h3>Mark Twain</h3>
+    <p>Author of The Adventures of Huckleberry Finn</p>
+  </div>
+
+  <div class="author-card">
+    <img src="p4.jpg" alt="Louisa May Alcott">
+    <h3>Louisa May Alcott</h3>
+    <p>Author of Little Women</p>
+  </div>
+
+  <div class="author-card">
+    <img src="f5.jfif" alt="F. Scott Fitzgerald">
+    <h3>F. Scott Fitzgerald</h3>
+    <p>Author of The Great Gatsby</p>
+  </div>
+
+  <div class="author-card">
+    <img src="a6.jpeg" alt="Elena Armas">
+    <h3>Elena Armas</h3>
+    <p>Author of The American Roommate Experiment</p>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Book Lover's Hub | All Rights Reserved
+</footer>
+
+</body>
+</html>
